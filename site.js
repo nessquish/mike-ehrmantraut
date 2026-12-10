@@ -770,7 +770,6 @@ function bindRelations(root) {
 function linkSources(root) {
   const sourceLinks = {
     'Википедия: Майк Эрмантраут': sourceContent.links['Майк_Эрмантраут'],
-    'GitHub ↗': sourceContent.links['mike-ehrmantraut'],
   };
   const watch = {
     'ЛУЧШЕ ЗВОНИТЕ СОЛУ': sourceContent.links['better-call-saul--1002061'],
