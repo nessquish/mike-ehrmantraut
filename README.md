@@ -72,7 +72,7 @@
 
 - [Репозиторий на GitHub](https://github.com/nessquish/mike-ehrmantraut)
 - [Демоверсия на GitHub Pages](https://nessquish.github.io/mike-ehrmantraut/?v=9f27143)
-- [Исходное техническое задание (DOCX)](docs/technical-assignment.docx)
+- [Читать техническое задание на GitHub](docs/technical-assignment.md) · [Скачать оригинал DOCX](docs/technical-assignment.docx)
 - [Макеты сайта в Figma](https://www.figma.com/design/eUsj88zNeFLjMHevlMYW8O?node-id=0-1)
 
 ## Автор и лицензия
