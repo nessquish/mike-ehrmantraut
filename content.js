@@ -112,8 +112,8 @@ const sourceContent = {
       "scene": "Признание Майка Стейси в финале эпизода «Five-O» (ЛЗС 1×06).",
       "quote": "«Я сломал своего мальчика. Я сломал своего мальчика» .",
       "cite": "Майк — Стэйси · ЛЗС 1×06",
-      "image": "person-matt.webp",
-      "avatar": "person-matt.webp",
+      "image": "person-matt.webp?v=9f27143",
+      "avatar": "person-matt.webp?v=9f27143",
       "alt": "Мэтт Эрмантраут"
     },
     "kaylee": {

@@ -4,7 +4,7 @@
 
 ## Живая демоверсия
 
-**[Открыть сайт на GitHub Pages →](https://nessquish.github.io/mike-ehrmantraut/)**
+**[Открыть сайт на GitHub Pages →](https://nessquish.github.io/mike-ehrmantraut/?v=9f27143)**
 
 Сайт знакомит с биографией Майка, показывает его отношения с другими героями и собирает ключевые события в интерактивную хронологию. Проект адресован зрителям, которые хотят освежить в памяти сюжет и разобраться в мотивах персонажа. Для тех, кто только начинает смотреть, есть отдельный раздел «Порядок просмотра». **Биография и хронология содержат спойлеры.**
 
@@ -71,7 +71,7 @@
 ## Ссылки и материалы
 
 - [Репозиторий на GitHub](https://github.com/nessquish/mike-ehrmantraut)
-- [Демоверсия на GitHub Pages](https://nessquish.github.io/mike-ehrmantraut/)
+- [Демоверсия на GitHub Pages](https://nessquish.github.io/mike-ehrmantraut/?v=9f27143)
 - [Исходное техническое задание (DOCX)](docs/technical-assignment.docx)
 - [Макеты сайта в Figma](https://www.figma.com/design/eUsj88zNeFLjMHevlMYW8O?node-id=0-1)
 
