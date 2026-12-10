@@ -608,7 +608,6 @@ body:has(#overlay[open]) { overflow: hidden; }
 .relation-avatar[aria-pressed="true"] { color: var(--text-primary); }
 .relation-avatar[aria-pressed="true"] .relation-avatar-picture { border-color: #e8a33d; }
 .relation-avatar-jimmy[aria-pressed="true"] .relation-avatar-picture { border-color: transparent; }
-.relation-avatar[data-person="matt"][aria-pressed="true"] img { filter: sepia(.75) saturate(1.8); }
 .relation-avatar:focus-visible { outline-offset: -2px; }
 .stable-text { display: grid; }
 .stable-text > span { grid-area: 1 / 1; min-width: 0; align-self: start; }

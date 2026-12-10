@@ -113,6 +113,7 @@ const sourceContent = {
       "quote": "«Я сломал своего мальчика. Я сломал своего мальчика» .",
       "cite": "Майк — Стэйси · ЛЗС 1×06",
       "image": "person-matt.webp",
+      "avatar": "person-matt.webp",
       "alt": "Мэтт Эрмантраут"
     },
     "kaylee": {
